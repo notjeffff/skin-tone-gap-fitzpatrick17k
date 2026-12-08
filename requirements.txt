@@ -1,0 +1,10 @@
+torch
+torchvision
+scikit-learn
+pandas
+numpy
+matplotlib
+pillow
+statsmodels
+scipy
+scikit-image
